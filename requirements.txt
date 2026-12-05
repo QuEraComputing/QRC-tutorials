@@ -42,7 +42,7 @@ gast==0.7.0
 google-pasta==0.2.0
 grpcio==1.76.0
 h5py==3.15.1
-idna==3.11
+idna==3.15
 ipykernel==7.1.0
 ipython==9.8.0
 ipython-pygments-lexers==1.1.1
