@@ -114,7 +114,7 @@ qbraid==0.10.0
 qbraid-core==0.1.45
 qpsolvers==4.8.2
 quimb==1.11.2
-requests==2.32.5
+requests==2.33.0
 requests-aws-sign==0.1.6
 requests-sigv4==0.1.6
 rich==14.2.0
