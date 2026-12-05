@@ -1,7 +1,7 @@
 absl-py==2.3.1
 amazon-braket-default-simulator==1.32.0
 amazon-braket-schemas==1.27.0
-amazon-braket-sdk==1.106.4
+amazon-braket-sdk==1.117.0
 annotated-types==0.7.0
 antlr4-python3-runtime==4.13.2
 appnope==0.1.4
